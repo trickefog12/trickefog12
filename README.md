@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I'm Christos Vatistas
 
-<!--
-**trickefog12/trickefog12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Python Backend Developer based in Athens, Greece — building production AI systems, backend APIs, and automation workflows. Electrical Engineering graduate (BSc, University of Thessaly), currently open to remote or hybrid AI / Python Developer roles.
 
-Here are some ideas to get you started:
+Featured Project
+KENTARON — Multi-Tenant AI Workforce Platform
+A multi-tenant B2B SaaS platform that gives businesses AI agents to automate repetitive operational work — starting with human-in-the-loop email triage, company-knowledge-grounded AI drafting, and approval workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Stack: Python, FastAPI, SQLModel, LiteLLM, Next.js (TypeScript), Docker Compose, Caddy, Pytest, GitHub Actions
+Highlights: Strict multi-tenant isolation, 734+ automated backend tests, forward-only SQL migrations with backup/restore drills, and per-organization safety gates. (Production code is private; architecture, engineering decisions, and screenshots are documented in the showcase repo.)
+Selected Public Repositories
+Repository	What it does	Stack
+kentaron-platform	Architecture & engineering showcase for KENTARON (multi-tenant AI SaaS)	FastAPI, Next.js, LiteLLM, Docker
+ai-service-api	Paywalled AI image analysis API with Stripe Checkout, verified webhooks & API key issuance	FastAPI, SQLAlchemy, Stripe, Cloud Vision, Pytest
+ai-vision-service-v2	Containerized async OCR & object detection microservice deployed on Cloud Run	FastAPI, Google Cloud Vision, Docker, GCP
+ai-data-warehouse-analyst	Interactive warehouse sales analytics app with automated cleaning & Playwright uptime checks	Python, Pandas, Streamlit, GitHub Actions
+Tech Stack
+Backend & AI: Python, FastAPI, SQLModel / SQLAlchemy, Pydantic, LiteLLM, OpenAI API, Google Cloud Vision
+Frontend: TypeScript, Next.js, React, Tailwind CSS
+Data & Infra: PostgreSQL, SQLite, Docker, Docker Compose, Caddy, Google Cloud Run, GitHub Actions, Pytest
+Connect
+LinkedIn: linkedin.com/in/christos-vatistas-9b4862274
