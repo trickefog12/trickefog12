@@ -9,7 +9,7 @@
 ### [KENTARON — Multi-Tenant AI Workforce Platform](https://github.com/trickefog12/kentaron-platform)
 A multi-tenant B2B SaaS platform that gives businesses AI agents to automate repetitive operational work — starting with human-in-the-loop email triage, company-knowledge-grounded AI drafting, and approval workflows.
 - **Stack:** Python, FastAPI, SQLModel, LiteLLM, Next.js (TypeScript), Docker Compose, Caddy, Pytest, GitHub Actions
-- **Highlights:** Strict multi-tenant isolation, 734+ automated backend tests, forward-only SQL migrations with backup/restore drills, and per-organization safety gates. *(Production code is private; architecture, engineering decisions, and screenshots are documented in the showcase repo.)*
+- **Highlights:** Strict multi-tenant isolation, 1,000+ automated backend tests, forward-only SQL migrations with backup/restore drills, and per-organization safety gates. *(Production code is private; architecture and engineering decisions are documented in the showcase repo.)*
 
 ---
 
